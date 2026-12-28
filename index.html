@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d16" />
+    <title>TERO — Racing 3D</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+      <header class="topbar"><a class="brand" href="/">TERO<span>RACING</span></a><div class="top-status"><span class="dot"></span> CIRCUITO NACIONAL · MODO CONTRARRELOJ</div></header>
+      <section class="hud">
+        <div class="stat"><small>TIEMPO</small><strong id="timer">00:00.000</strong></div>
+        <div class="stat"><small>VELOCIDAD</small><strong><span id="speed">0</span><i> KM/H</i></strong></div>
+        <div class="stat"><small>MEJOR VUELTA</small><strong id="best">--:--.---</strong></div>
+      </section>
+      <section class="intro" id="intro"><div class="eyebrow">EXPERIENCIA DE CONDUCCIÓN 3D</div><h1>DOMINA<br/><em>EL ASFALTO.</em></h1><p>Arranca el motor. Encuentra tu trazada. Haz historia.</p><button id="start">EMPEZAR CARRERA <span>→</span></button><div class="keys">CONTROLES <b>W</b> ACELERAR <b>S</b> FRENAR <b>A</b><b>D</b> GIRAR</div></section>
+      <div class="toast" id="toast"></div>
+      <div class="mobile-controls"><button id="left">◀</button><button id="brake">▼</button><button id="gas">▲</button><button id="right">▶</button></div>
+      <footer><span>TERO RACING © 2026</span><span>BUILT FOR THE FAST</span></footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
